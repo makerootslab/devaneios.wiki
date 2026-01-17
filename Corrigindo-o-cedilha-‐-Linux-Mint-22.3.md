@@ -46,7 +46,7 @@ Execute o seguinte comando no terminal:
 
 Reinicie o computador.
 
-Fonte: 
+Fontes: 
 
 1. https://superuser.com/questions/1075992/cedilla-under-c-%c3%a7-in-us-international-with-dead-keys-keyboard-layout-in-linu
 
