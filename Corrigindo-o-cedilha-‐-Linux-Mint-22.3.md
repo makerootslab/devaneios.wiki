@@ -1,4 +1,3 @@
-# Corrigindo o cedilha em teclado internacional
 
 Observação: testado com sucesso em janeiro de 2026 no Linux Mint 22.3!
 
